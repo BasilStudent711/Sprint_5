@@ -19,3 +19,6 @@ htmlcov/
 # Системные файлы ОС
 .DS_Store
 Thumbs.db
+
+.gigaide/
+check_browser.py

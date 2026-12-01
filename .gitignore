@@ -1,0 +1,21 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python и pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Файлы IDE (Giga IDE / PyCharm / VS Code)
+.idea/
+.vscode/
+*.iml
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
